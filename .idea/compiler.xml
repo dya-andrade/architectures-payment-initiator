@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="package-by-layer" />
+        <module name="common" />
+        <module name="recurring" />
+        <module name="profiles" />
+        <module name="vertical-slice" />
+        <module name="payment" />
+        <module name="worker" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
